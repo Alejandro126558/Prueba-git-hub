@@ -323,7 +323,7 @@ if ($accion === 'editar_form') {
                     <button type="submit" name="eliminar" class="btn btn-danger" onclick="return confirm('¿Está seguro de eliminar este registro?')">Eliminar</button>
                 </form>
                 <br>
-                <a href="?accion=menu" class="btn btn-secondary">Volver al menú</a>
+                <a href="?accion=menu" class="btn btn-secondary">-Volver al menú</a>
             <?php endif; ?>
         <?php endif; ?>
 
